@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.2
+Type=Application
+Name=Videos
+GenericName=Video Player
+Exec=/usr/bin/cutie-video %U
+TryExec=/usr/bin/cutie-video
+Icon=cutie-video
+Terminal=false
+StartupNotify=false
+Comment=MX-style gesture video player for Cutie Shell
+Categories=AudioVideo;Video;Player;
+MimeType=video/mp4;video/x-matroska;video/webm;video/x-msvideo;video/quicktime;video/3gpp;video/mp2t;video/mpeg;video/ogg;

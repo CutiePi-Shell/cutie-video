@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Card.qml</file>
+        <file>VideoRow.qml</file>
+        <file>FolderVideosPage.qml</file>
+        <file>PlayerPage.qml</file>
+        <file>NetworkStreamSheet.qml</file>
+        <file>MediaInfoSheet.qml</file>
+    </qresource>
+</RCC>
